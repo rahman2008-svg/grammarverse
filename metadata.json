@@ -1,0 +1,6 @@
+{
+  "name": "GrammarVerse",
+  "description": "Complete English Learning OS. Learn Grammar, practice with 100,000+ offline questions, track mistakes, build vocabulary, and practice speaking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
